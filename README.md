@@ -8,4 +8,4 @@ Vídeo explicativo com avatar e voz do Nei (Explicavideos v2): seu site encontra
 - Área: https://linnoff88-dev.github.io/arckhe-seo-pratica/arckheseo/
 - Método: https://linnoff88-dev.github.io/arckhe-arckheseo-pratica/arckheseo-metodo/guia/
 
-Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-seo-pratica).
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-seo-pratica/).
