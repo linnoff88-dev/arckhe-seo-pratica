@@ -1,9 +1,9 @@
 # inemaSEO na prática: seu site encontrado no Google, no Bing e nas IAs
 
-Vídeo explicativo com avatar e voz do Nei (Explicavideos v2): seu site encontrado no Google, no Bing e nas respostas das IAs, sem ferramenta paga. Escrever mais páginas não resolve se a fundação está quebrada. O vídeo mostra, na prática, o inemaSEO, método aberto usado no ecossistema INEMA: os três princípios (fundação primeiro, só dado real, medido sem a marca), as 10 etapas com os scripts (auditoria, fundação técnica, medição, entidade, território, conteúdo com trava anti-invenção, links, notícias e aviso aos buscadores), o trabalho dos agentes com dois portões humanos, a cadência e o plano B.
+Vídeo explicativo com avatar e voz do Nei (Explicavideos v2): seu site encontrado no Google, no Bing e nas respostas das IAs, sem ferramenta paga. Escrever mais páginas não resolve se a fundação está quebrada. O vídeo mostra, na prática, o inemaSEO, método aberto usado no ecossistema ARCKHÉ AI: os três princípios (fundação primeiro, só dado real, medido sem a marca), as 10 etapas com os scripts (auditoria, fundação técnica, medição, entidade, território, conteúdo com trava anti-invenção, links, notícias e aviso aos buscadores), o trabalho dos agentes com dois portões humanos, a cadência e o plano B.
 
-- Assistir: https://inematds.github.io/inemaseo-pratica/videos/
-- Área: https://eventos.inema.pro/inemaseo/
-- Método: https://inematds.github.io/inemaseo-metodo/guia/
+- Assistir: https://linnoff88-dev.github.io/arckhe-seo-pratica/videos/
+- Área: https://eventos.arckhe.pro/inemaseo/
+- Método: https://linnoff88-dev.github.io/arckhe-seo-pratica/guia/
 
-Conteúdo aberto e gratuito do [INEMA.CLUB](https://inema.club).
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://arckhe).
